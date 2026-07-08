@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop | Pixel Party</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="economy.js" defer></script>
+    <script src="shared.js" defer></script>
+    <script src="shop.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Pixel Party
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="snake.html">Snake</a>
+        <a href="minesweeper.html">Minesweeper</a>
+        <a href="tetris.html">Tetris</a>
+        <a href="shop.html" aria-current="page">Shop</a>
+      </nav>
+    </header>
+
+    <main class="game-layout">
+      <section class="game-stage shop-stage" aria-labelledby="shop-title">
+        <div class="game-topline">
+          <div>
+            <p class="eyebrow">Rewards</p>
+            <h1 id="shop-title">Shop</h1>
+          </div>
+          <a class="back-link" href="index.html">Main Menu</a>
+        </div>
+
+        <section class="wallet-panel" aria-label="Player wallet">
+          <div>
+            <span>Party Points</span>
+            <strong id="shop-points">0</strong>
+          </div>
+          <p>Earn points from achievements and repeatable game finishes, then spend them on game effects and looks. Purchases are saved in this browser.</p>
+        </section>
+
+        <section aria-labelledby="items-title">
+          <h2 id="items-title" class="shop-section-title">Cosmetics</h2>
+          <div id="shop-items" class="shop-grid"></div>
+        </section>
+
+        <section aria-labelledby="achievements-title">
+          <h2 id="achievements-title" class="shop-section-title">Achievements</h2>
+          <div id="achievement-list" class="achievement-grid"></div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

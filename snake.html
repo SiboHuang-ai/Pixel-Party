@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Snake | Pixel Party</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="economy.js" defer></script>
+    <script src="shared.js" defer></script>
+    <script src="snake.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Pixel Party
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="snake.html" aria-current="page">Snake</a>
+        <a href="minesweeper.html">Minesweeper</a>
+        <a href="tetris.html">Tetris</a>
+        <a href="shop.html">Shop</a>
+      </nav>
+    </header>
+
+    <main class="game-layout">
+      <section class="game-stage" aria-labelledby="snake-title">
+        <div class="game-topline">
+          <div>
+            <p class="eyebrow">Classic arcade</p>
+            <h1 id="snake-title">Snake</h1>
+          </div>
+          <a class="back-link" href="index.html">Main Menu</a>
+        </div>
+
+        <div class="play-shell">
+          <div class="canvas-wrap">
+            <canvas id="snake-board" width="480" height="480" aria-label="Snake game board"></canvas>
+          </div>
+          <aside class="side-panel">
+            <div class="stat-row">
+              <span>Score</span>
+              <strong id="snake-score">0</strong>
+            </div>
+            <div class="stat-row">
+              <span>Best</span>
+              <strong id="snake-best">0</strong>
+            </div>
+            <p id="snake-status" class="status-text">Press Start or an arrow key.</p>
+            <button id="snake-start" class="primary-button" type="button">Start Game</button>
+            <button id="snake-reset" class="secondary-button" type="button">Restart</button>
+          </aside>
+        </div>
+
+        <div class="touch-pad" aria-label="Snake touch controls">
+          <button data-snake-dir="up" aria-label="Move up">Up</button>
+          <button data-snake-dir="left" aria-label="Move left">Left</button>
+          <button data-snake-dir="down" aria-label="Move down">Down</button>
+          <button data-snake-dir="right" aria-label="Move right">Right</button>
+        </div>
+
+        <div class="game-info-grid" aria-label="Snake information">
+          <section class="info-panel">
+            <h2>About Snake</h2>
+            <p>Guide the snake around the board and eat pink snacks to grow. The run ends if you hit a wall or crash into your own tail.</p>
+          </section>
+          <section class="info-panel">
+            <h2>Keybinds</h2>
+            <dl class="keybind-list">
+              <div><dt>Arrow Keys</dt><dd>Move</dd></div>
+              <div><dt>WASD</dt><dd>Move</dd></div>
+              <div><dt>Restart Button</dt><dd>New run</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

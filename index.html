@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pixel Party</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="economy.js" defer></script>
+    <script src="shared.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-current="page">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Pixel Party
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="snake.html">Snake</a>
+        <a href="minesweeper.html">Minesweeper</a>
+        <a href="tetris.html">Tetris</a>
+        <a href="shop.html">Shop</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="game-menu home-menu" aria-labelledby="game-menu-title">
+        <div class="section-heading">
+          <p class="eyebrow">Pixel Party</p>
+          <h1 id="game-menu-title">Choose a Game</h1>
+        </div>
+
+        <div class="game-grid">
+          <a class="game-card snake-card" href="snake.html">
+            <span class="game-preview snake-preview" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </span>
+            <span class="game-title">Snake</span>
+            <span class="game-desc">Collect snacks, grow longer, and dodge your own tail.</span>
+            <span class="play-link">Play Snake</span>
+          </a>
+
+          <a class="game-card mines-card" href="minesweeper.html">
+            <span class="game-preview mines-preview" aria-hidden="true">
+              <span>1</span><span></span><span>!</span><span></span><span>2</span><span></span><span></span><span>1</span><span></span>
+            </span>
+            <span class="game-title">Minesweeper</span>
+            <span class="game-desc">Reveal safe tiles and flag hidden mines before they pop.</span>
+            <span class="play-link">Play Minesweeper</span>
+          </a>
+
+          <a class="game-card tetris-card" href="tetris.html">
+            <span class="game-preview tetris-preview" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </span>
+            <span class="game-title">Tetris</span>
+            <span class="game-desc">Stack falling blocks, clear rows, and keep the board open.</span>
+            <span class="play-link">Play Tetris</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

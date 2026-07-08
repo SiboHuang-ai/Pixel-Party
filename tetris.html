@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tetris | Pixel Party</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="economy.js" defer></script>
+    <script src="shared.js" defer></script>
+    <script src="tetris.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Pixel Party
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="snake.html">Snake</a>
+        <a href="minesweeper.html">Minesweeper</a>
+        <a href="tetris.html" aria-current="page">Tetris</a>
+        <a href="shop.html">Shop</a>
+      </nav>
+    </header>
+
+    <main class="game-layout">
+      <section class="game-stage" aria-labelledby="tetris-title">
+        <div class="game-topline">
+          <div>
+            <p class="eyebrow">Falling blocks</p>
+            <h1 id="tetris-title">Tetris</h1>
+          </div>
+          <a class="back-link" href="index.html">Main Menu</a>
+        </div>
+
+        <div class="play-shell tetris-shell">
+          <div class="canvas-wrap tetris-wrap">
+            <canvas id="tetris-board" width="220" height="440" aria-label="Tetris game board"></canvas>
+          </div>
+          <aside class="side-panel">
+            <div class="stat-row">
+              <span>Score</span>
+              <strong id="tetris-score">0</strong>
+            </div>
+            <div class="stat-row">
+              <span>Lines</span>
+              <strong id="tetris-lines">0</strong>
+            </div>
+            <div class="stat-row">
+              <span>Level</span>
+              <strong id="tetris-level">1</strong>
+            </div>
+            <p id="tetris-status" class="status-text">Press Start or Space.</p>
+            <button id="tetris-start" class="primary-button" type="button">Start Game</button>
+            <button id="tetris-reset" class="secondary-button" type="button">Restart</button>
+          </aside>
+        </div>
+
+        <div class="touch-pad tetris-pad" aria-label="Tetris touch controls">
+          <button data-tetris-action="left" aria-label="Move left">Left</button>
+          <button data-tetris-action="rotate" aria-label="Rotate">Rotate</button>
+          <button data-tetris-action="down" aria-label="Move down">Down</button>
+          <button data-tetris-action="right" aria-label="Move right">Right</button>
+          <button data-tetris-action="drop" aria-label="Hard drop">Drop</button>
+        </div>
+
+        <div class="game-info-grid" aria-label="Tetris information">
+          <section class="info-panel">
+            <h2>About Tetris</h2>
+            <p>Move and rotate falling blocks to fill complete rows. Cleared rows score points, and the pieces fall faster as your level rises.</p>
+          </section>
+          <section class="info-panel">
+            <h2>Keybinds</h2>
+            <dl class="keybind-list">
+              <div><dt>Left / Right</dt><dd>Move piece</dd></div>
+              <div><dt>Up or W</dt><dd>Rotate</dd></div>
+              <div><dt>Down or S</dt><dd>Soft drop</dd></div>
+              <div><dt>Space</dt><dd>Hard drop</dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
